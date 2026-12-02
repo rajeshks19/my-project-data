@@ -1,3 +1,4 @@
+
 {
   "version": 1,
   "currency": "INR",
@@ -6,290 +7,290 @@
     {
       "model": "FZ-FI V3",
       "variant_code": "D70400/D73400",
-      "ex_showroom": 117660,
+      "ex_showroom": 118160,
       "rsa": 350,
-      "p_plus_5yr": 677,
+      "p_plus_5yr": 777,
       "less_margin": 2500,
-      "sale_price": 118687
+      "sale_price": 119287
     },
     {
       "model": "FZ RAVE",
       "variant_code": "D73500/D70500",
-      "ex_showroom": 125980,
+      "ex_showroom": 126480,
       "rsa": 350,
-      "p_plus_5yr": 677,
+      "p_plus_5yr": 777,
       "less_margin": 2500,
-      "sale_price": 127007
+      "sale_price": 127607
     },
     {
       "model": "FZ BLUE FLEX",
       "variant_code": "D00100",
-      "ex_showroom": 126380,
+      "ex_showroom": 126880,
       "rsa": 350,
-      "p_plus_5yr": 677,
+      "p_plus_5yr": 777,
       "less_margin": 2500,
-      "sale_price": 127407
+      "sale_price": 128007
     },
     {
       "model": "FZS V4 STD",
       "variant_code": "BJEC00/BXP300",
-      "ex_showroom": 131780,
+      "ex_showroom": 132280,
       "rsa": 350,
-      "p_plus_5yr": 677,
+      "p_plus_5yr": 777,
       "less_margin": 2500,
-      "sale_price": 132807
+      "sale_price": 133407
     },
     {
       "model": "FZS V4 HYBRID DLX",
       "variant_code": "BST100/BST300",
-      "ex_showroom": 142100,
+      "ex_showroom": 142600,
       "rsa": 350,
-      "p_plus_5yr": 677,
+      "p_plus_5yr": 777,
       "less_margin": 2500,
-      "sale_price": 143127
+      "sale_price": 143727
     },
     {
       "model": "FZ-X NON HYBRID",
       "variant_code": "D53100",
-      "ex_showroom": 126770,
+      "ex_showroom": 127270,
       "rsa": 350,
-      "p_plus_5yr": 677,
+      "p_plus_5yr": 777,
       "less_margin": 2500,
-      "sale_price": 127797
+      "sale_price": 128397
     },
     {
       "model": "FZ-X HYBRID",
       "variant_code": "D52100",
-      "ex_showroom": 146210,
+      "ex_showroom": 146710,
       "rsa": 350,
-      "p_plus_5yr": 677,
+      "p_plus_5yr": 777,
       "less_margin": 2500,
-      "sale_price": 147237
+      "sale_price": 147837
     },
     {
       "model": "XSR 155 Base",
       "variant_code": "DD4100/DD4200",
-      "ex_showroom": 157700,
+      "ex_showroom": 158700,
       "rsa": 350,
-      "p_plus_5yr": 677,
+      "p_plus_5yr": 777,
       "less_margin": 3000,
-      "sale_price": 158727
+      "sale_price": 159827
     },
     {
       "model": "XSR 155 Mid",
       "variant_code": "DD4100/DD4200",
-      "ex_showroom": 161700,
+      "ex_showroom": 162700,
       "rsa": 350,
-      "p_plus_5yr": 677,
+      "p_plus_5yr": 777,
       "less_margin": 3000,
-      "sale_price": 162727
+      "sale_price": 163827
     },
     {
       "model": "XSR 155 Top",
       "variant_code": "DD4100/DD4200",
-      "ex_showroom": 163700,
+      "ex_showroom": 164700,
       "rsa": 350,
-      "p_plus_5yr": 677,
+      "p_plus_5yr": 777,
       "less_margin": 3000,
-      "sale_price": 164727
+      "sale_price": 165827
     },
     {
       "model": "MT 15 STD",
       "variant_code": "BXU500/BXUD00",
-      "ex_showroom": 166510,
+      "ex_showroom": 168010,
       "rsa": 350,
-      "p_plus_5yr": 677,
+      "p_plus_5yr": 777,
       "less_margin": 3000,
-      "sale_price": 167537
+      "sale_price": 169137
     },
     {
       "model": "MT15 V2 NEW STD",
       "variant_code": "BXU500/BXUD00",
-      "ex_showroom": 167410,
+      "ex_showroom": 168910,
       "rsa": 350,
-      "p_plus_5yr": 677,
+      "p_plus_5yr": 777,
       "less_margin": 3000,
-      "sale_price": 168437
+      "sale_price": 170037
     },
     {
       "model": "MT15 V2 MONSTAR",
       "variant_code": "BXUB00",
-      "ex_showroom": 168910,
+      "ex_showroom": 170410,
       "rsa": 350,
-      "p_plus_5yr": 677,
+      "p_plus_5yr": 777,
       "less_margin": 3000,
-      "sale_price": 169937
+      "sale_price": 171537
     },
     {
       "model": "MT15 V2 NEW DLX",
       "variant_code": "BXU300/BXUC00",
-      "ex_showroom": 176630,
+      "ex_showroom": 178130,
       "rsa": 350,
-      "p_plus_5yr": 677,
+      "p_plus_5yr": 777,
       "less_margin": 3000,
-      "sale_price": 177657
+      "sale_price": 179257
     },
     {
       "model": "R15 V4 Without QS",
       "variant_code": "DM4500/DM4A00",
-      "ex_showroom": 176650,
+      "ex_showroom": 177250,
       "rsa": 350,
-      "p_plus_5yr": 677,
+      "p_plus_5yr": 777,
       "less_margin": 3000,
-      "sale_price": 177677
+      "sale_price": 178377
     },
     {
       "model": "R15 V4 With QS",
       "variant_code": "DM4600/D6K100",
-      "ex_showroom": 180400,
+      "ex_showroom": 181900,
       "rsa": 350,
-      "p_plus_5yr": 677,
+      "p_plus_5yr": 777,
       "less_margin": 3000,
-      "sale_price": 181427
+      "sale_price": 183027
     },
     {
       "model": "R15 M SILVER",
       "variant_code": "DM4300/DM4900",
-      "ex_showroom": 191230,
+      "ex_showroom": 192730,
       "rsa": 350,
-      "p_plus_5yr": 677,
+      "p_plus_5yr": 777,
       "less_margin": 3000,
-      "sale_price": 192257
+      "sale_price": 193857
     },
     {
       "model": "R15 V4 MGP",
       "variant_code": "DM4B00",
-      "ex_showroom": 176950,
+      "ex_showroom": 178450,
       "rsa": 350,
-      "p_plus_5yr": 677,
+      "p_plus_5yr": 777,
       "less_margin": 3000,
-      "sale_price": 177977
+      "sale_price": 179577
     },
     {
       "model": "R15 M ICON",
       "variant_code": "BPDY00/BPDT00",
-      "ex_showroom": 201440,
+      "ex_showroom": 202490,
       "rsa": 350,
-      "p_plus_5yr": 677,
+      "p_plus_5yr": 777,
       "less_margin": 3000,
-      "sale_price": 202467
+      "sale_price": 203617
     },
     {
       "model": "R15 S",
       "variant_code": "DM4400/B0T500",
-      "ex_showroom": 160070,
+      "ex_showroom": 161570,
       "rsa": 350,
-      "p_plus_5yr": 677,
+      "p_plus_5yr": 777,
       "less_margin": 3000,
-      "sale_price": 161097
+      "sale_price": 162697
     },
     {
       "model": "YZF R2 STD",
       "variant_code": "BTA100",
       "ex_showroom": 231400,
       "rsa": 350,
-      "p_plus_5yr": 899,
+      "p_plus_5yr": 999,
       "less_margin": 3000,
-      "sale_price": 232649
+      "sale_price": 232749
     },
     {
       "model": "YZF R2 QS",
       "variant_code": "BTA200",
       "ex_showroom": 240400,
       "rsa": 350,
-      "p_plus_5yr": 899,
+      "p_plus_5yr": 999,
       "less_margin": 3000,
-      "sale_price": 241649
+      "sale_price": 241749
     },
     {
       "model": "YZF R2M",
       "variant_code": "D92100",
       "ex_showroom": 253900,
       "rsa": 350,
-      "p_plus_5yr": 899,
+      "p_plus_5yr": 999,
       "less_margin": 3000,
-      "sale_price": 255149
+      "sale_price": 255249
     },
     {
       "model": "FASCINO HYBRID DRUM",
       "variant_code": "BGPK00/DG5900",
-      "ex_showroom": 81680,
+      "ex_showroom": 82480,
       "rsa": 350,
-      "p_plus_5yr": 455,
+      "p_plus_5yr": 555,
       "less_margin": 1800,
-      "sale_price": 82485
+      "sale_price": 83385
     },
     {
       "model": "FASCINO HYBRID DISC",
       "variant_code": "BGPL00/DG5800",
-      "ex_showroom": 91970,
+      "ex_showroom": 92770,
       "rsa": 350,
-      "p_plus_5yr": 455,
+      "p_plus_5yr": 555,
       "less_margin": 1800,
-      "sale_price": 92775
+      "sale_price": 93675
     },
     {
       "model": "FASCINO HYBRID S",
       "variant_code": "BGPJ00/DG5700",
-      "ex_showroom": 99930,
+      "ex_showroom": 100730,
       "rsa": 350,
-      "p_plus_5yr": 455,
+      "p_plus_5yr": 555,
       "less_margin": 1800,
-      "sale_price": 100735
+      "sale_price": 101635
     },
     {
       "model": "RAY ZR DRUM",
       "variant_code": "BKXE00/BKXP00",
-      "ex_showroom": 81580,
+      "ex_showroom": 82380,
       "rsa": 350,
-      "p_plus_5yr": 455,
+      "p_plus_5yr": 555,
       "less_margin": 1800,
-      "sale_price": 82385
+      "sale_price": 83285
     },
     {
       "model": "RAY ZR DISC",
       "variant_code": "BKXD00/BKXN00",
-      "ex_showroom": 89380,
+      "ex_showroom": 90180,
       "rsa": 350,
-      "p_plus_5yr": 455,
+      "p_plus_5yr": 555,
       "less_margin": 1800,
-      "sale_price": 90185
+      "sale_price": 91085
     },
     {
       "model": "RAY ZR STR LCD",
       "variant_code": "BKXF00/BKXR00",
-      "ex_showroom": 95630,
+      "ex_showroom": 96430,
       "rsa": 350,
-      "p_plus_5yr": 455,
+      "p_plus_5yr": 555,
       "less_margin": 1800,
-      "sale_price": 96435
+      "sale_price": 97335
     },
     {
       "model": "RAY ZR STR TFT",
       "variant_code": "BKXM00",
-      "ex_showroom": 102140,
+      "ex_showroom": 102940,
       "rsa": 350,
-      "p_plus_5yr": 455,
+      "p_plus_5yr": 555,
       "less_margin": 1800,
-      "sale_price": 102945
+      "sale_price": 103845
     },
     {
       "model": "AEROX 155 STD",
       "variant_code": "BLV700",
-      "ex_showroom": 146430,
+      "ex_showroom": 147930,
       "rsa": 350,
-      "p_plus_5yr": 677,
+      "p_plus_5yr": 777,
       "less_margin": 2600,
-      "sale_price": 147457
+      "sale_price": 149057
     },
     {
       "model": "AEROX 155 DLX",
       "variant_code": "BLV800",
-      "ex_showroom": 150450,
+      "ex_showroom": 151950,
       "rsa": 350,
-      "p_plus_5yr": 677,
+      "p_plus_5yr": 777,
       "less_margin": 2600,
-      "sale_price": 151477
+      "sale_price": 153077
     }
   ]
 }
