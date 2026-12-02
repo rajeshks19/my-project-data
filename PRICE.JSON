@@ -1,6 +1,6 @@
 
 {
-  "version": 1,
+  "version": DEC26,
   "currency": "INR",
   "price_rule": "sale_price = ex_showroom + rsa + p_plus_5yr; less_margin is informational and is not deducted.",
   "models": [
