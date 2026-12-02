@@ -1,163 +1,166 @@
 {
-  "bikes":
-[
-{ "name": "FZFI V3",
-  "price": 142049,
-  "images": ["fzfi1.webp", "fzfi2.webp"]}
-,
+  "version": DEC26,
 
-{ "name": "FZ-RAVE (Titan, Black)",
-  "price": 151284,
-  "images": ["fzrave1.webp", "fzrave2.webp"]}
-,
-
-{ "name": "FZ BLUE FLEX (Black)",
-  "price": 151728,
-  "images": ["fzblueflexblack.webp"]}
-,
-
-{ "name": "FZS V4 STD(Grey, White, Green, Black)",
-  "price": 157756,
-  "images": ["fzsstd1.webp", "fzsstd3.webp", "fzsstd4.webp", "fzsstd2.webp"]}
-,
-
-{ "name": "FZS V4 HYBRID DLX(Matt Black, Cyan, Ice Storm)",
-  "price": 169211,
-  "images": ["fzshyb3.webp", "fzshyb1.webp","fzshybrid-icestorm.webp" ,"fzshyb2.webp"]}
-,
-
-{ "name": "FZX NOR (Black, Armada-Blue)",
-  "price": 152739,
-  "images": ["fzxnor2.webp", "fzxnor1.webp"]}
-,
-
-{ "name": "FZX HYBRID (Matt-Titan)",
-  "price": 174337,
-  "images": ["fzxhyb1.webp"]}
-,
-
-{ "name": "XSR-155 Base (Red)",
-  "price": 191711,
-  "images": ["xsr2.webp"]}
-,
-
-{ "name": "XSR-155 Mid (Silver)",
-  "price": 195711,
-  "images": ["xsr1.webp"]}
-,
-
-{ "name": "XSR-155 Top (Black, Green, Blue)",
-  "price": 197711,
-  "images": ["xsr5.webp","xsr3.webp", "xsr4.webp"]}
-,
-
-{ "name": "MT 15 STD (Black)",
-  "price": 200969,
-  "images": ["mt15stdoldblack.webp"]}
-,
-
-{ "name": "MT15 V2-NEW STD(Cyan)",
-  "price": 202168,
-  "images": ["mt15stdnewcyan.webp"]}
-,
-
-{ "name": "MT 15 V2 -MONSTER",
-  "price": 203833,
-  "images": ["mt15monstermotogp.webp"]}
-,
-
-{ "name": "MT 15 V2 NEW DLX (Black, Violet, Cyan-White)",
-  "price": 212402,
-  "images": ["mtnewdlx1.webp", "mtnewdlx3.webp", "mtnewdlx2.webp","mt-white vermilion.webp"]}
-,
-
-{ "name": "R15-V4 (Black, White - Without Quick-Shifter)",
-  "price": 212765,
-  "images": ["r15v4black2.webp", "r15v4white.webp"]}
-,
-
-{ "name": "R15 V4 (Blue, White - With Quick-Shifter)",
-  "price": 217227,
-  "images": ["r15v4racingblue.webp", "r15v4white.webp", "r15v4pearlwhite.webp"]}
-,
-
-{ "name": "R15 M SILVER",
-  "price": 229448,
-  "images": ["r15msilver.webp"]}
-,
-
-{ "name": "R15 V4 MOTO-GP",
-  "price": 213598,
-  "images": ["r15mmgp.webp"]}
-,
-
-{ "name": "R15 M ICON",
-  "price": 240781,
-  "images": ["r15micon.webp"]}
-,
-
-{ "name": "R15 S",
-  "price": 193801,
-  "images": ["r15sblac1.webp", "r15sblack2.webp", "r15sblue.webp"]}
-,
-
-{ "name": "YZF R2 STD (Black, Dark-Grey)",
-  "price": 275259,
-  "images": ["r2stdmetallicblack.webp", "r2stddarkbluishgray.webp"]}
-,
-
-{ "name": "YZF R2 Quick-Shifter  (Blue, White)",
-  "price": 285262,
-  "images": ["r2qsracingblue.webp", "r2qswhite.webp"]}
-,
-
-{ "name": "YZF R2M",
-  "price": 300279,
-  "images": ["r2mgreyblue.webp"]}
-,
-
-{ "name": "New Fascino HYBRID DRUM (Red, Black,White)",
-  "price": 101356,
-  "images": ["fascinodrum2.webp", "fascinodrum1.webp", "fascinodrum3.webp"]}
-,
-
-{ "name": "New Fascino HYBRID DISC (Armada, Cool Blue, Light Green)",
-  "price": 112778,
-  "images": ["fascinodisk3.webp", "fascinodisk2.webp", "fascinodisk1.webp"]}
-,
-
-{ "name": "New Fascino HYBRID S (Matt Black, Matt Grey)",
-  "price": 121613,
-  "images": ["fascinons1.webp", "fascinons2.webp"]}
-,
-
-{ "name": "RAY ZR DR (Black)",
-  "price": 101232,
-  "images": ["rayzrdr2.webp"]}
-,
-
-{ "name": "RAY ZR DI (Armada-Blue, Black, White)",
-  "price": 109903,
-  "images": ["rayzrdidlx2.webp", "rayzrdiscmetallicblack_disc.webp", "rayzrdiscwhite.webp"]}
-,
-
-{ "name": "RAY ZR STREET RALLY LCD (Black, White)",
-  "price": 116840,
-  "images": ["rayzrstrblack.webp", "rayzrstr2.webp"]}
-,
-
-{ "name": "RAY ZR STREET RALLY TFT  (Titan, Black)",
-  "price": 124182,
-  "images": ["rayzrstrtftmatte_black_tft.webp", "rayzrstrtftmatte_titan_tft.webp"]}
-,
-
-{ "name": "AEROX 155 STD",
-  "price": 178450,
-  "images": ["aerox1.webp"]}
-,
-
-{ "name": "AEROX 155 S DLX",
-  "price": 182925,
-  "images": ["aeroxs1.webp", "aeroxs2.webp"]}
-]
+  "bikes": [
+    {
+      "name": "FZFI V3",
+      "price": 142604,
+      "images": ["fzfi1.webp", "fzfi2.webp"]
+    },
+    {
+      "name": "FZ-RAVE (Titan, Black)",
+      "price": 151839,
+      "images": ["fzrave1.webp", "fzrave2.webp"]
+    },
+    {
+      "name": "FZ BLUE FLEX (Black)",
+      "price": 152283,
+      "images": ["fzblueflexblack.webp"]
+    },
+    {
+      "name": "FZS V4 STD(Grey, White, Green, Black)",
+      "price": 158311,
+      "images": ["fzsstd1.webp", "fzsstd3.webp", "fzsstd4.webp", "fzsstd2.webp"]
+    },
+    {
+      "name": "FZS V4 HYBRID DLX(Matt Black, Cyan, Ice Storm)",
+      "price": 169766,
+      "images": ["fzshyb3.webp", "fzshyb1.webp", "fzshybrid-icestorm.webp", "fzshyb2.webp"]
+    },
+    {
+      "name": "FZX NOR (Black, Armada-Blue)",
+      "price": 153294,
+      "images": ["fzxnor2.webp", "fzxnor1.webp"]
+    },
+    {
+      "name": "FZX HYBRID (Matt-Titan)",
+      "price": 174892,
+      "images": ["fzxhyb1.webp"]
+    },
+    {
+      "name": "XSR-155 Base (Red)",
+      "price": 192711,
+      "images": ["xsr2.webp"]
+    },
+    {
+      "name": "XSR-155 Mid (Silver)",
+      "price": 196711,
+      "images": ["xsr1.webp"]
+    },
+    {
+      "name": "XSR-155 Top (Black, Green, Blue)",
+      "price": 198711,
+      "images": ["xsr5.webp", "xsr3.webp", "xsr4.webp"]
+    },
+    {
+      "name": "MT 15 STD (Black)",
+      "price": 202634,
+      "images": ["mt15stdoldblack.webp"]
+    },
+    {
+      "name": "MT15 V2-NEW STD(Cyan)",
+      "price": 203833,
+      "images": ["mt15stdnewcyan.webp"]
+    },
+    {
+      "name": "MT 15 V2 -MONSTER",
+      "price": 205498,
+      "images": ["mt15monstermotogp.webp"]
+    },
+    {
+      "name": "MT 15 V2 NEW DLX (Black, Violet, Cyan-White)",
+      "price": 214067,
+      "images": ["mtnewdlx1.webp", "mtnewdlx3.webp", "mtnewdlx2.webp", "mt-white vermilion.webp"]
+    },
+    {
+      "name": "R15-V4 (Black, White - Without Quick-Shifter)",
+      "price": 213431,
+      "images": ["r15v4black2.webp", "r15v4white.webp"]
+    },
+    {
+      "name": "R15 V4 (Blue, White - With Quick-Shifter)",
+      "price": 218892,
+      "images": ["r15v4racingblue.webp", "r15v4white.webp", "r15v4pearlwhite.webp"]
+    },
+    {
+      "name": "R15 M SILVER",
+      "price": 231113,
+      "images": ["r15msilver.webp"]
+    },
+    {
+      "name": "R15 V4 MOTO-GP",
+      "price": 215263,
+      "images": ["r15mmgp.webp"]
+    },
+    {
+      "name": "R15 M ICON",
+      "price": 241947,
+      "images": ["r15micon.webp"]
+    },
+    {
+      "name": "R15 S",
+      "price": 195466,
+      "images": ["r15sblac1.webp", "r15sblack2.webp", "r15sblue.webp"]
+    },
+    {
+      "name": "YZF R2 STD (Black, Dark-Grey)",
+      "price": 275259,
+      "images": ["r2stdmetallicblack.webp", "r2stddarkbluishgray.webp"]
+    },
+    {
+      "name": "YZF R2 Quick-Shifter  (Blue, White)",
+      "price": 285262,
+      "images": ["r2qsracingblue.webp", "r2qswhite.webp"]
+    },
+    {
+      "name": "YZF R2M",
+      "price": 300279,
+      "images": ["r2mgreyblue.webp"]
+    },
+    {
+      "name": "New Fascino HYBRID DRUM (Red, Black,White)",
+      "price": 102244,
+      "images": ["fascinodrum2.webp", "fascinodrum1.webp", "fascinodrum3.webp"]
+    },
+    {
+      "name": "New Fascino HYBRID DISC (Armada, Cool Blue, Light Green)",
+      "price": 113666,
+      "images": ["fascinodisk3.webp", "fascinodisk2.webp", "fascinodisk1.webp"]
+    },
+    {
+      "name": "New Fascino HYBRID S (Matt Black, Matt Grey)",
+      "price": 122501,
+      "images": ["fascinons1.webp", "fascinons2.webp"]
+    },
+    {
+      "name": "RAY ZR DR (Black)",
+      "price": 102120,
+      "images": ["rayzrdr2.webp"]
+    },
+    {
+      "name": "RAY ZR DI (Armada-Blue, Black, White)",
+      "price": 110791,
+      "images": ["rayzrdidlx2.webp", "rayzrdiscmetallicblack_disc.webp", "rayzrdiscwhite.webp"]
+    },
+    {
+      "name": "RAY ZR STREET RALLY LCD (Black, White)",
+      "price": 117728,
+      "images": ["rayzrstrblack.webp", "rayzrstr2.webp"]
+    },
+    {
+      "name": "RAY ZR STREET RALLY TFT  (Titan, Black)",
+      "price": 125070,
+      "images": ["rayzrstrtftmatte_black_tft.webp", "rayzrstrtftmatte_titan_tft.webp"]
+    },
+    {
+      "name": "AEROX 155 STD",
+      "price": 180115,
+      "images": ["aerox1.webp"]
+    },
+    {
+      "name": "AEROX 155 S DLX",
+      "price": 184590,
+      "images": ["aeroxs1.webp", "aeroxs2.webp"]
+    }
+  ]
 }
